@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "iPAS AI 初級備考",
+    "slug": "ipas-ai-exam-mvp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "ipasai",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F2E8"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router", "expo-sqlite"]
+  }
+}

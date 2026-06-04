@@ -1,0 +1,42 @@
+{
+  "junior": {
+    "level": "L1",
+    "subjects": [
+      {
+        "subjectCode": "L11",
+        "subjectName": "人工智慧基礎概論",
+        "minutes": 75,
+        "questionCount": 50
+      },
+      {
+        "subjectCode": "L12",
+        "subjectName": "生成式 AI 應用與規劃",
+        "minutes": 75,
+        "questionCount": 50
+      }
+    ],
+    "questionType": "single-choice",
+    "passRules": [
+      "同時報考同一級等之所有科目，平均達 70 分，且每科成績不得低於 60 分。",
+      "非同時報考同一級等之所有科目，每科皆達 70 分。"
+    ],
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/exam-info"
+  },
+  "futureMiddle": [
+    {
+      "subjectCode": "L21",
+      "subjectName": "人工智慧技術應用與規劃",
+      "enabled": false
+    },
+    {
+      "subjectCode": "L22",
+      "subjectName": "大數據處理分析與應用",
+      "enabled": false
+    },
+    {
+      "subjectCode": "L23",
+      "subjectName": "機器學習技術與應用",
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "junior-l11-official-11501-l11-01",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11101",
+    "questionText": "下列何者不屬於資料整合（Data Integration）的主要目的？",
+    "options": {
+      "A": "統一不同來源資料的格式與欄位定義，以確保分析一致性；",
+      "B": "識別並處理重複資料，避免影響模型訓練結果；",
+      "C": "整併多來源資料，以提升資料完整性與應用價值；",
+      "D": "依資料保存政策延長原始資料留存期限，以利未來可能的分析需求"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-02",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11102",
+    "questionText": "某智慧城市專案導入 AI 技術，以優化垃圾收集路線調度並即時監測空氣品質變\n化。系統需持續蒐集環境數據（如 PM2.5、氣體濃度）與設備狀態（如垃圾桶滿\n溢度） 。下列何種技術最直接支援上述需求？",
+    "options": {
+      "A": "專家系統（Expert System）；",
+      "B": "決策支援系統（Decision Support System）；",
+      "C": "啟發式決策引擎（Heuristic Decision Engine）；",
+      "D": "感知器網路（Sensor Network）"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-03",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11201",
+    "questionText": "下列何者不符合非監督式學習（Unsupervised Learning）的典型特徵？",
+    "options": {
+      "A": "模型可依據資料中的特徵相似性進行自動分群；",
+      "B": "訓練過程中不需仰賴事先定義的標籤資料；",
+      "C": "常用於探索資料的潛在結構或隱含模式；",
+      "D": "模型主要學習輸入特徵與既定目標標記之間的對應關係"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-04",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11202",
+    "questionText": "某保險公司建立 AI 理賠金額預測模型。歷史理賠資料經檢定後呈近似常態分佈，\n但仍存在少數極端高額案件。資料科學團隊在不破壞整體分佈特性的前提下，規\n劃進行離群值處理。下列何者最不適當？",
+    "options": {
+      "A": "依統計準則（如 Z-score 或 IQR）評估後，再決定是否調整或處理極端值；",
+      "B": "採用截尾（Trimming）處理極端值，以提升模型穩定性；",
+      "C": "使用 One-hot 編碼（One-hot Encoding）將離群值轉換為類別特徵以改善數值穩\n定性；",
+      "D": "結合領域知識評估其合理性，再決定保留或修正"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-05",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11203",
+    "questionText": "某銀行建立 AI 詐欺交易偵測模型。歷史交易資料中，詐欺樣本比例極低，導致模\n型訓練時偏向預測為「正常交易」 。資料科學團隊評估採用SMOTE（Synthetic \nMinority Over-sampling Technique）改善訓練資料分佈。下列何者最符合 SMOTE\n技術的主要功能？",
+    "options": {
+      "A": "透過隨機刪除部分正常交易資料，以降低類別失衡程度；",
+      "B": "依據少數類別樣本的特徵空間，合成產生新的少數類別樣本；",
+      "C": "調整模型的損失函數（Loss Function）權重，使誤判少數類別時的懲罰提高；",
+      "D": "以交叉驗證（Cross-validation）方式重新分割資料集，使各折資料類別比例一\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 2 頁，共 12 頁 \n \n答案 題目 \n致"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-06",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11301",
+    "questionText": "資料科學團隊在模型訓練前，需對數值特徵進行正規化（Normalization）或標準\n化（Standardization） 。為確保模型評估結果具真實性並避免資料洩漏（Data \nLeakage） ，下列何者為最適當的作法？",
+    "options": {
+      "A": "於資料分割前，先對完整資料集計算統計量並進行標準化處理；",
+      "B": "先分割訓練資料（Training Data ）和測試資料（Test Data） ，並各自獨立計算\n統計量後進行標準化；",
+      "C": "先分割訓練資料（Training Data）和測試資料（Test Data） ，僅以訓練資料計算\n統計量，再套用至測試資料；",
+      "D": "僅對訓練資料（Training Data）進行標準化處理，測試資料（Test Data）保持原\n始數值"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-07",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11302",
+    "questionText": "某電信公司建立機器學習模型預測用戶流失風險。資料中包含多個類別型特徵\n（Categorical Features） ，例如「資費方案類型」與「客戶地區」 。為使模型能有效\n使用這些特徵，下列何者最直接用於將類別型特徵轉換為模型可處理的數值格\n式？",
+    "options": {
+      "A": "資料分群（Data Clustering）；",
+      "B": "特徵交叉（Feature Cross）；",
+      "C": "One-hot 編碼（One-hot Encoding）；",
+      "D": "寬深模型（Wide and Deep）"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-08",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11401",
+    "questionText": "某零售企業在建置機器學習模型預測顧客購買機率時， 資料同時包含大量稀疏類\n別特徵與數值型特徵。 團隊希望模型既能學習過去已出現的特徵組合規律，也能\n對未出現的特徵組合做出合理預測。 下列哪一種模型架構最適合此類需求？",
+    "options": {
+      "A": "線性迴歸（Linear Regression）；",
+      "B": "決策樹（Decision Tree）；",
+      "C": "支援向量機（Support Vector Machine, SVM）；",
+      "D": "寬深模型（Wide and Deep）"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-09",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11402",
+    "questionText": "某影音串流平台建立神經網路模型，用於預測使用者最可能感興趣的影片類型。\n模型輸出層需將結果轉換為各類別的機率分佈，以便系統依機率高低推薦內容。\n下列哪一種函數最適合用於模型輸出層？",
+    "options": {
+      "A": "Softmax 函數（Softmax Function）；",
+      "B": "Sigmoid 函數（Sigmoid Function）；",
+      "C": "線性函數（Linear Function）；",
+      "D": "ReLU 函數（Rectified Linear Unit Function）\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 3 頁，共 12 頁 \n \n答案 題目"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-10",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11101",
+    "questionText": "某設計公司導入生成式 AI（Generative AI）工具，用於自動產生產品概念圖與風\n格草圖。為了讓系統能依據既有圖像資料產生具有變化且風格一致的新圖像，模\n型必須具備學習資料特性並生成新樣本的能力。下列哪一種模型技術或方法最符\n合上述需求？",
+    "options": {
+      "A": "隱變量自編碼器（Variational Autoencoder, V AE）；",
+      "B": "隨機森林（Random Forest）；",
+      "C": "K-近鄰演算法（K-Nearest Neighbors, KNN）；",
+      "D": "貝氏網路（Bayesian Network）"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-11",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11102",
+    "questionText": "某企業導入生成式 AI（Generative AI）系統自動產出會議摘要，並規劃額外建置\n一套 AI 系統，用於評估摘要內容的正確性與完整性。下列何者為此 AI 系統的核\n心目標？",
+    "options": {
+      "A": "自動新增專業名詞與技術指標；",
+      "B": "判斷摘要是否遺漏關鍵資訊或出現語意錯誤；",
+      "C": "調整語音轉文字結果；",
+      "D": "自動標註摘要的關鍵字與主題標籤"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-12",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11201",
+    "questionText": "ChatGPT、Gemini 等對話型生成式 AI 工具所依據的基礎模型技術，下列何者正\n確？",
+    "options": {
+      "A": "決策樹（Decision Tree）；",
+      "B": "大型語言模型（Large Language Model, LLM）；",
+      "C": "生成對抗網路（Generative Adversarial Network, GAN）；",
+      "D": "圖卷積網路（Graph Convolutional Network, GCN）"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-13",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11202",
+    "questionText": "根據《金融機構運用人工智慧技術作業規範》 ，金融機構於使用人工智慧提供金融\n服務並直接與消費者互動時，下列何者非必要揭露之資訊？",
+    "options": {
+      "A": "該服務之 AI 模型原始程式碼；",
+      "B": "服務適用對象與用途範圍；",
+      "C": "該服務是否為 AI 自動完成；",
+      "D": "該服務是否提供替代方案"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-14",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11203",
+    "questionText": "下列哪一項「AI 技術應用與產業領域」的對應最為恰當？",
+    "options": {
+      "A": "利用 AI 分析商場顧客購買紀錄以預測股票市場波動—智慧交通；",
+      "B": "使用 AI 進行設備故障預測與預防性維護—智慧製造；",
+      "C": "以 AI 模型融合即時氣象資料與乘客消費行為特徵，推薦會員升級優惠方案—\n智慧醫療；",
+      "D": "利用 AI 分析社群媒體互動以提升臨床診斷準確度—金融服務業\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 4 頁，共 12 頁 \n \n答案 題目"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-15",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11301",
+    "questionText": "在資料處理中，下列何者屬於「結構化數據」的例子？",
+    "options": {
+      "A": "儲存在 MySQL 資料庫中的訂單記錄；",
+      "B": "以 JSON 格式儲存的商品訂單資訊；",
+      "C": "用 XML 標註的產品目錄；",
+      "D": "儲存在純文字檔案中的客服對話紀錄"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-16",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11302",
+    "questionText": "關於敘述性統計指標，下列敘述何者最為正確？",
+    "options": {
+      "A": "中位數（Median）能有效反映極端值對資料分佈的影響；",
+      "B": "標準差（Standard Deviation）越大，代表資料越集中；",
+      "C": "百分位數（Percentile）主要用於衡量資料在整體分布中的相對位置；",
+      "D": "平均值（Mean）適合描述偏態且包含離群值（Outliers）的資料"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-17",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11401",
+    "questionText": "某企業資料分析人員需針對不同型態的數據選擇合適的視覺化工具。下列哪一種\n情境最適合使用直方圖（Histogram）？",
+    "options": {
+      "A": "檢視顧客年齡資料在不同區間的集中情形；",
+      "B": "分析產品售價與銷售量之間的關聯程度；",
+      "C": "比較各產品類別的年度銷售總額；",
+      "D": "在地圖上標示各縣市加盟店的地理分布位置"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-18",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11402",
+    "questionText": "某電商平台工程師需在已排序的價格清單中，快速定位指定價格是否存在，給定\n排序後陣列：arr = [3, 8, 14, 19, 21, 27, 33, 45, 52]。若搜尋目標值為 27，且採用標\n準二分搜尋（Binary Search）流程（每次比較後排除中位數） ，請問最多需要比較\n幾次即可找到目標？",
+    "options": {
+      "A": "2 次；",
+      "B": "3 次；",
+      "C": "4 次；",
+      "D": "5 次"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-19",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11101",
+    "questionText": "某物流公司導入強化式學習（Reinforcement Learning）優化車隊調度。模型在系\n統運行過程中，會依據不同配送狀態動態調整行動選擇方式，使決策結果逐步朝\n較佳績效收斂。上述模型在學習過程中的調整行為，最符合下列哪一項強化式學\n習核心機制？",
+    "options": {
+      "A": "調整策略函數以改變行動選擇機率；",
+      "B": "更新訓練資料分布以降低模型偏差；",
+      "C": "重新分群狀態資料以識別決策類型；",
+      "D": "建立正確決策標籤進行誤差修正"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-20",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11102",
+    "questionText": "某團隊訓練影像分類模型，發現模型在訓練資料上的準確率達 98%，但在測試資\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 5 頁，共 12 頁 \n \n答案 題目 \n料上僅有 72%。若團隊希望提升模型對新資料的適應能力，並增加訓練資料的多\n樣性，下列何者最適合？",
+    "options": {
+      "A": "增加模型的深度與參數量，使模型學習更多細節；",
+      "B": "對訓練影像進行旋轉、翻轉等隨機變化；",
+      "C": "提高訓練速度，使模型更快完成學習；",
+      "D": "僅保留模型表現較好的訓練資料"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-21",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11201",
+    "questionText": "某時尚品牌導入生成式 AI（Generative AI）技術，建立服裝設計輔助系統。系統\n需根據設計師輸入的風格條件，自動產生具有高度視覺品質、細節穩定且風格變\n化自然的服裝草圖。團隊特別重視生成結果的穩定性與多樣性控制能力。在此需\n求下，下列哪一種模型技術或方法較為適合？",
+    "options": {
+      "A": "支援向量機（Support Vector Machine, SVM）；",
+      "B": "生成對抗網路（Generative Adversarial Network, GAN）；",
+      "C": "決策樹（Decision Tree）；",
+      "D": "擴散模型（Diffusion Model）"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-22",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11202",
+    "questionText": "某製造業工廠規劃導入 AI 監控系統，持續分析設備感測數據（如溫度、震動與壓\n力） 。系統需能在缺乏完整異常標註資料的情況下，辨識與一般運作型態顯著不同\n的狀態，並發出預警。在此需求下，下列何種技術較為適合？",
+    "options": {
+      "A": "使用支援向量機（Support Vector Machine, SVM）建立異常分類模型；",
+      "B": "以決策樹（Decision Tree）學習異常類型的判斷規則；",
+      "C": "採用變分自編碼器（Variational Autoencoder, V AE）學習正常資料分佈；",
+      "D": "使用生成對抗網路（Generative Adversarial Network, GAN）直接預測異常標籤"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-23",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11203",
+    "questionText": "在 AI 推論服務架構設計中， 「批次推論（Batch Inference） 」與「即時推論（Real-\ntime Inference） 」常依任務特性選擇不同機制。下列關於兩者特性的敘述何者最正\n確？",
+    "options": {
+      "A": "批次推論通常以同步請求方式回傳結果，以確保資料一致性；即時推論則多採\n非同步機制以提升系統吞吐量（Throughput）；",
+      "B": "批次推論多用於延遲容忍度較高的大規模資料處理，通常以吞吐量\n（Throughput）最佳化為優先；即時推論則著重於請求回應時間的穩定性與低延遲\n特性；",
+      "C": "批次推論因計算資源需求高，僅適用於影像類模型；即時推論則主要應用於結\n構化資料模型；",
+      "D": "即時推論為確保回應速度，通常限制為單筆資料輸入；批次推論則可支援同步\n多筆資料即時回傳\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 6 頁，共 12 頁 \n \n答案 題目"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-24",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11301",
+    "questionText": "某企業導入大型語言模型作為客服助理。模型已具備穩定語言能力，但在回覆偏\n好一致性與組織規範遵循方面仍需優化，團隊因此規劃導入人類反饋強化學習\n（RLHF）流程，下列何者最不屬於 RLHF 階段的典型技術活動？",
+    "options": {
+      "A": "透過人工評估方式建立偏好資料，使模型的不同候選輸出可反映人類主觀品質\n差異；",
+      "B": "訓練一個能依據人類偏好判斷輸出品質的模型，作為模型優化過程中的回饋依\n據；",
+      "C": "依據品質評估結果，調整模型生成策略，使其輸出更符合偏好導向的行為表\n現；",
+      "D": "以未標註語料為主進行長週期表示學習訓練，以提升模型基礎語言建模能力"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-25",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11302",
+    "questionText": "在大型語言模型（LLM）的推論服務中，常透過請求批次處理（Batching）來提升\n系統效能。關於批次處理（Batching）機制的影響，下列敘述何者最正確？",
+    "options": {
+      "A": "Batching 可提升加速器資源使用效率並增加整體吞吐量（Throughput） ，但在部\n分情境下可能對單筆請求延遲造成影響；",
+      "B": "Batching 主要用於加快單筆請求回應時間；",
+      "C": "Batching 的效益主要來自降低記憶體使用量，對於吞吐量（Throughput）與延\n遲表現影響有限；",
+      "D": "Batching 在低併發（Concurrency）請求下，仍能明顯提升系統效能"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-26",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11401",
+    "questionText": "在可解釋 AI(Explainable AI, XAI) 的分類架構中，LIME（Local Interpretable \nModel-agnostic Explanations）屬於哪一類解釋技術？",
+    "options": {
+      "A": "內建可解釋模型（Intrinsic Interpretability） ：模型本身具有透明的決策結構；",
+      "B": "對話式解釋系統（Conversational AI Explainer） ：透過互動對話提供模型解釋；",
+      "C": "後處理模型解釋（post-hoc） ：對已訓練模型提供外部解釋 \n；",
+      "D": "代理模型技術（Surrogate Model） ：訓練另一個簡單模型來完全取代原黑盒模型\n進行推論"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-27",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11402",
+    "questionText": "SHAP（SHapley Additive exPlanations）值常用於分析機器學習模型的輸出行為。\n下列何者最符合 SHAP 值所提供的資訊？",
+    "options": {
+      "A": "模型在訓練過程中，各特徵對損失函數收斂速度的影響程度；",
+      "B": "依據特徵對模型整體準確率的影響，自動篩除低重要性變數；",
+      "C": "在單一預測結果中，各輸入特徵對最終輸出所產生的貢獻分配；",
+      "D": "透過調整特徵權重，使模型在推論階段降低計算複雜度"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-28",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11101",
+    "questionText": "在金融業導入 AI 模型與可解釋性技術時，反事實解釋（Counterfactual\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 7 頁，共 12 頁 \n \n答案 題目 \nExplanation）最符合下列哪一種應用？",
+    "options": {
+      "A": "分析整體客戶群的信用風險分布，以預測未來違約率趨勢；",
+      "B": "回溯歷史呆帳案例，辨識造成違約的主要影響因素；",
+      "C": "分析在模型不變的前提下，客戶申請資料變動對授信決策結果的影響；",
+      "D": "依據客戶輪廓與行為資料，推薦最適合的金融商品以提升交叉銷售"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-29",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11102",
+    "questionText": "在深度學習模型的分析與驗證過程中，研究人員有時會利用「顯著性圖（Saliency \nMap） 」來輔助理解模型行為。下列何者最符合此技術的主要用途？",
+    "options": {
+      "A": "量化各輸入特徵對模型整體預測準確度的平均影響程度；",
+      "B": "標示輸入資料中對單一預測結果影響較大的區域或部分；",
+      "C": "評估在不同模型參數設定下，預測結果的穩定性變化；",
+      "D": "比較不同模型架構在測試資料上的泛化能力差異"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-30",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11201",
+    "questionText": "某商業銀行想建立洗錢行為檢測系統，擁有過去 5 年的交易記錄，其中包含已確\n認的洗錢案例（標記為「異常」 ）和正常交易（標記為「正常」 ） 。銀行希望系統能\n自動識別新交易是否為洗錢行為，請問使用下列哪一種機器學習方法最為適合？",
+    "options": {
+      "A": "監督式學習的分類問題；",
+      "B": "非監督式學習的分群問題；",
+      "C": "強化式學習；",
+      "D": "非監督式學習的關聯規則挖掘"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-31",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11202",
+    "questionText": "某農場收集了大量作物葉片影像，但只有 30%的影像有病害類別標註，其餘 70%\n的影像沒有任何標籤。農場希望充分利用所有資料來訓練病害識別模型。這種情\n況最適合使用哪一種學習方法？",
+    "options": {
+      "A": "半監督式學習（Semi-supervised Learning）；",
+      "B": "監督式學習（Supervised Learning）；",
+      "C": "非監督式學習（Unsupervised Learning）；",
+      "D": "強化式學習（Reinforcement Learning）"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-32",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11203",
+    "questionText": "某環保局想建立 AI 系統監測空氣品質，透過分析監測站攝影機拍攝的影像來識別\n煙霧。系統需要在影像中找出煙霧區域並標示其位置和範圍。這個應用主要屬於\n電腦視覺的哪個技術領域？",
+    "options": {
+      "A": "影像分類，判斷影像中是否有煙霧；",
+      "B": "物件偵測，找出煙霧位置並用方框標示；",
+      "C": "影像分割，精確標示出煙霧的像素區域；",
+      "D": "人臉辨識，識別煙霧來源"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-33",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11301",
+    "questionText": "某公車系統想預測各站點的到站時間，需要考慮歷史班次資料、即時路況、天氣\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 8 頁，共 12 頁 \n \n答案 題目 \n等因素。由於路況變化複雜，傳統循環神經網路（Recurrent Neural Network, \nRNN）在建模時可能難以保留較早期的重要資訊。下列哪種架構最能解決這個問\n題？",
+    "options": {
+      "A": "卷積神經網路（Convolutional Neural Network, CNN） ，利用卷積層捕捉局部特\n徵；",
+      "B": "自編碼器（Autoencoder, AE） ，先進行資料壓縮再重建；",
+      "C": "全連接神經網路（Fully Connected Neural Network, FCNN） ，增加隱藏層數量；",
+      "D": "長短期記憶網路（Long Short-Term Memory, LSTM） ，改善RNN 的長期記憶問\n題"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-34",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11302",
+    "questionText": "某保險公司每月處理約 50 萬筆理賠申請，希望建立 AI 系統自動識別可疑的詐欺\n案件。由於公司內部缺乏 AI 專業人員，且需要快速上線驗證效果，IT 資訊主管正\n在評估不同的 AI 平台解決方案。在去識別化個人隱私資料後，下列哪一種平台類\n型最適合該公司的需求？",
+    "options": {
+      "A": "從零開始建立深度學習框架並自行訓練模型；",
+      "B": "採用開源機器學習框架進行客製化模型開發；",
+      "C": "使用雲端 AutoML 平台進行自動化模型訓練；",
+      "D": "購買現成的詐欺偵測軟體套件直接部署"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-35",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11401",
+    "questionText": "某市政府規劃釋出市民用電資料供學術研究使用，資料內容包含用電紀錄與部分\n人口統計欄位。考量資料可能涉及可識別個人之資訊，且須符合個人資料保護相\n關規範，下列哪一種資料處理方式最為適當？",
+    "options": {
+      "A": "提供完整資料集並透過合約約定研究用途與保密責任；",
+      "B": "僅保留用電數值資料，移除所有其他欄位以避免識別風險；",
+      "C": "對具識別風險的資料欄位進行轉換處理，並移除直接識別資訊；",
+      "D": "僅將資料加密後提供，確保資料在傳輸過程中的安全性"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-36",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11402",
+    "questionText": "某電子製造公司建置 AI 視覺檢測系統，用於辨識 PCB 電路板製程缺陷。系統在\n影像判讀任務上表現穩定，但其模型設計與訓練目標皆侷限於特定應用範圍，無\n法直接遷移至其他營運決策任務。依人工智慧能力範疇分類，下列何者最符合該\n系統特性？",
+    "options": {
+      "A": "弱 AI（Weak AI/Narrow AI）；",
+      "B": "強 AI（Strong AI）；",
+      "C": "通用人工智慧（Artificial General Intelligence, AGI）；",
+      "D": "超級人工智慧（Artificial Superintelligence, ASI）"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-37",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11101",
+    "questionText": "某紡織製造公司導入 AI 系統進行布料瑕疵檢測，每天需處理來自 30 條產線的影\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 9 頁，共 12 頁 \n \n答案 題目 \n像資料，包括高解析度照片、感測器數值、生產參數記錄等多種格式。該公司收\n集的資料量從每日 2GB 增長至 50GB，且需在布料離開產線前的 3 秒內完成瑕疵\n判定。近期團隊發現系統在尖峰時段容易出現判定延遲，影響製程節奏。若要優\n先改善此問題，下列哪一種做法最適合？",
+    "options": {
+      "A": "擴充資料儲存容量，以因應長期資料累積需求；",
+      "B": "強化即時資料處理與推論計算資源配置，以降低延遲風險；",
+      "C": "調整資料格式標準，以降低跨來源整合複雜度；",
+      "D": "增加資料驗證與清理機制，以提升資料品質穩定性"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-38",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11102",
+    "questionText": "某果園管理公司計畫導入 AI 系統協助農民判斷蘋果成熟度，透過分析果實特徵資\n訊，評估成熟狀態並自動判斷採收時機。根據 AI 應用領域的分類，這個系統主要\n屬於哪一個應用領域？",
+    "options": {
+      "A": "自然語言處理（Natural Language Processing）；",
+      "B": "電腦視覺（Computer Vision）；",
+      "C": "語音識別（Speech Recognition）；",
+      "D": "推薦系統（Recommendation System）"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-39",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11201",
+    "questionText": "某企業評估於不同業務場景導入機器學習技術。下列哪一項應用情境與機器學習\n類型的搭配最為適當？",
+    "options": {
+      "A": "在醫療影像分析中，同時運用少量已標註資料與大量未標註影像進行模型訓練\n—監督式學習（Supervised Learning）；",
+      "B": "在智慧推薦系統中，利用顧客是否點擊的歷史標籤資料預測未來偏好—非監督\n式學習（Unsupervised Learning）；",
+      "C": "在詐欺交易分析中，模型透過錯誤判斷所產生的損失作為回饋訊號，持續調整\n策略—監督式學習（Supervised Learning）；",
+      "D": "在股價資料分析中，將歷史價格變動模式劃分為若干趨勢型態，且未使用人工\n標註—非監督式學習（Unsupervised Learning）"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-40",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11202",
+    "questionText": "某製造業公司建置機器學習模型，用於預測產品是否為瑕疵品。實際生產資料\n中，瑕疵品比例極低，大多數樣本皆為正常品。模型測試時發現，即使模型多數\n預測為正常品，仍可獲得很高的整體準確率。在此情境下，若希望更有效衡量模\n型對瑕疵品的辨識能力，下列何者較適合作為主要評估指標？",
+    "options": {
+      "A": "F1-score；",
+      "B": "均方誤差（Root Mean Squared Error, RMSE）；",
+      "C": "準確率（Accuracy）；",
+      "D": "判定係數（R², Coefficient of Determination）\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 10 頁，共 12 頁 \n \n答案 題目"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-41",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11203",
+    "questionText": "在大型語言模型（LLM）的效能優化中，Flash Attention 常被用來改善 Transformer\n注意力機制的運算效率。關於 Flash Attention 的主要效益，下列敘述何者最正確？",
+    "options": {
+      "A": "透過忽略影響較小的注意力權重，減少模型需要計算的關聯數量，以降低運算\n成本；",
+      "B": "透過調整注意力計算與資料處理方式，減少中間結果的儲存需求，進而改善速\n度與資源使用效率；",
+      "C": "透過增加注意力計算的並行程度，使模型可同時處理更多注意力頭部；",
+      "D": "透過將注意力結果暫存於高速快取記憶體，以避免重複計算造成延遲"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-42",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11301",
+    "questionText": "某企業建置基於檢索增強生成（RAG）的法遵知識輔助系統，用於整合法規條\n文、內控制度與歷史函釋文件。系統運行後發現，每當法規更新或新增解釋文件\n時，需重新建立完整索引，導致更新期間系統暫停服務，且部分回應偶有引用舊\n版內容的情形。若希望在兼顧查詢效率的同時提升知識更新彈性與系統穩定性，\n下列何者最適合？",
+    "options": {
+      "A": "提升模型推論資源配置，以維持高流量查詢時的回應效能；",
+      "B": "調整語言模型的輸出限制機制，以降低生成內容與法規不一致的風險；",
+      "C": "建立固定法規問答對照表，以規則化方式優先回應常見問題；",
+      "D": "導入可支援增量更新的索引管理方式，使異動文件可即時反映於檢索結果"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-43",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11302",
+    "questionText": "關於機器學習不同的學習模式，下列敘述何者錯誤？ \n1. 監督式學習（Supervised Learning）透過已標註資料學習輸入與目標之間的對應\n關係，常見任務包含分類與數值預測。 \n2. 非監督式學習（Unsupervised Learning）雖不需標註資料，但通常需預先定義每\n筆資料的正確輸出類別以利模型收斂。 \n3. 半監督式學習（Semi-supervised Learning）在訓練過程中僅利用未標註資料進行\n特徵學習，並不涉及標註資料。 \n4. 自監督式學習（Self-supervised Learning）的訓練方式與監督式學習相同，皆需\n人工逐筆提供標註資料。 \n5. 強化式學習（Reinforcement Learning）透過與環境互動並依據回饋訊號調整策\n略，以優化決策行為。 \n6. 自監督式學習（Self-supervised Learning）通常利用資料本身產生訓練目標，以\n降低對人工標註資料的依賴。",
+    "options": {
+      "A": "2、3、6；",
+      "B": "2、4、5；",
+      "C": "1、3、6；",
+      "D": "2、3、4\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 11 頁，共 12 頁 \n \n答案 題目"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-44",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11401",
+    "questionText": "某零售業者建立顧客行為預測模型，資料集中包含「年消費金額」 、 「平均單筆交\n易金額」及「會員年資」等數值型特徵。資料分析顯示，部分金額特徵呈現高度\n偏態分布，少數樣本的數值顯著高於多數觀測值。為降低極端值對模型學習穩定\n性的影響，下列哪一種特徵工程方法最適合？",
+    "options": {
+      "A": "對數轉換（Log Transformation）；",
+      "B": "區間化（Binning）；",
+      "C": "One-hot 編碼（One-hot Encoding）；",
+      "D": "隨機重抽樣（Random Resampling）"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-45",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11402",
+    "questionText": "某團隊訓練深層神經網路模型時，發現訓練誤差長時間幾乎未下降，模型參數更\n新幅度極小，呈現學習停滯現象。若研判問題與梯度傳遞效率有關，下列何者最\n適合的改善策略？",
+    "options": {
+      "A": "延長模型訓練時間，使模型有更多機會調整參數；",
+      "B": "增加訓練樣本數量，以提升模型學習能力；",
+      "C": "調整模型中的啟動函數設定，以改善訓練過程的穩定性；",
+      "D": "簡化模型結構，以降低模型過度擬合的可能性"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-46",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11101",
+    "questionText": "某市政府建置城市治理資料平台，需整合交通車流偵測資料、路口監視器影像，\n以及民眾透過陳情系統提交的文字通報。由於各類資料格式、儲存方式與資料型\n態差異甚大，導致資料清理與整合成本顯著增加。就大數據特性而言，此專案最\n主要面臨下列哪一項挑戰？",
+    "options": {
+      "A": "V olume；",
+      "B": "Velocity；",
+      "C": "Variety；",
+      "D": "Veracity"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-47",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11102",
+    "questionText": "某企業規劃導入 AI 技術支援多項資料分析任務中，下列何種屬於結構化預測\n（Structured Prediction）問題？",
+    "options": {
+      "A": "判斷一封電子郵件是否為垃圾郵件；",
+      "B": "預測未來一週的產品需求量；",
+      "C": "預測客戶是否可能流失；",
+      "D": "為語音內容轉換後的文字進行逐詞標註"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-48",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11201",
+    "questionText": "某物流公司想導入 AI 以提升營運效率，評估不同資料型態與模型架構。下列哪一\n種應用情境最適合採用卷積神經網路（Convolutional Neural Network, CNN）作為\n主要模型架構？",
+    "options": {
+      "A": "依據包裹每日掃描紀錄的時間序列，預測下週各倉庫的進貨量波動；\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第一科：人工智慧基礎概論 \n考試日期：115 年 03 月 21 日 \n第 12 頁，共 12 頁 \n \n答案 題目",
+      "B": "根據客服對話逐句內容的先後順序，判斷客訴是否可能升級為申訴案件；",
+      "C": "根據倉庫監視器影像，自動辨識貨架是否缺貨並標示缺貨區域位置；",
+      "D": "依據車隊 GPS 路徑點的連續軌跡，預測下一段可能行駛路線"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-49",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11202",
+    "questionText": "某 AI 科技公司在工業缺陷檢測領域已有成熟的辨識產品經驗。現欲與新客戶合作\n開發一項類似產品的表面瑕疵檢測系統，但因新產品量產不久，標註樣本極為稀\n少且專家標註成本高昂。在不大幅增加標註預算的前提下，下列哪一種做法最能\n利用該公司既有的技術優勢來提升模型表現？",
+    "options": {
+      "A": "增加模型參數規模，使模型具備更強表達能力；",
+      "B": "透過資料增強（Data Augmentation）擴展影像變化，以提升模型穩定性；",
+      "C": "重新蒐集大量影像並進行完整人工標註；",
+      "D": "採用遷移學習（Transfer Learning） ，利用既有預訓練模型進行調整"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 12
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l11-official-11501-l11-50",
+    "level": "L1",
+    "subjectCode": "L11",
+    "topicCode": "L11203",
+    "questionText": "某醫院使用機器學習模型篩檢癌症患者。模型預測結果會決定哪些病人需要進一\n步檢查。院方非常重視盡量找出所有可能的癌症患者，即希望降低漏診（Missed \nDiagnosis）風險，即便這可能增加一些誤判。下列哪一個評估指標最能反映模型\n找出癌症患者的能力？",
+    "options": {
+      "A": "精準率（Precision）；",
+      "B": "召回率（Recall）；",
+      "C": "假陽性率（False Positive Rate）；",
+      "D": "ROC-AUC 曲線"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l11-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%96_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164304.pdf",
+      "page": 12
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-01",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "某零售企業導入生成式 AI 商品推薦系統。測試結果顯示，在購物行為、偏好設定\n與價格區間相同的情況下，不同客戶族群收到的推薦商品類型仍出現明顯差異，\n且差異方向不易以既有行銷策略解釋。若在模型架構與推論設定皆未調整情形\n下，專案目標是優先降低可能的模型偏差風險，下列何者最合理？",
+    "options": {
+      "A": "重新檢視訓練資料的樣本分布與代表性；",
+      "B": "限制推薦結果僅顯示高銷量商品；",
+      "C": "降低模型參數規模以簡化決策邏輯；",
+      "D": "提高推薦結果的隨機性以增加多樣性"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-02",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "在進行大型語言模型 (LLM) 企業專屬知識的 Fine-tuning 時，若內部 GPU 運算資\n源與記憶體嚴重受限，下列哪一種參數高效微調（PEFT, Parameter Efficient Fine-\nTuning）技術最能在維持模型效能的前提下，顯著降低需更新的參數數量？",
+    "options": {
+      "A": "知識蒸餾（Knowledge Distillation）；",
+      "B": "提示詞工程（Prompt Engineering）；",
+      "C": "梯度凍結（Gradient Freezing）；",
+      "D": "低秩適配（Low-Rank Adaptation）"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-03",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某企業規劃透過 Low-Code 平台建置可視化儀表板，以支援營運數據的即時監控\n與分析判讀。若企業特別關注儀表板顯示結果的穩定性與分析可信度，下列何者\n最應優先確認？",
+    "options": {
+      "A": "是否具備穩定的資料串接能力與即時更新機制；",
+      "B": "是否提供自動化決策建議與預測分析模組；",
+      "C": "是否支援彈性介面設計與多角色權限管理；",
+      "D": "是否整合流程觸發與跨系統通知功能"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-04",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "某企業導入生成式 AI 客服系統後發現，系統整體運作穩定，且在單位時間內可處\n理大量對話請求。部分使用者仍反映在互動過程中回覆出現卡頓感，經初步排除\n網路連線與前端介面效能問題後，若專案團隊希望針對此現象進行效能測試，下\n列何者最符合測試重點？",
+    "options": {
+      "A": "評估系統長時間運作的穩定程度；",
+      "B": "測量系統單位時間的總處理量；",
+      "C": "比較不同回覆內容的語言品質；",
+      "D": "分析單次互動回覆的反應速度表現"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-05",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "某企業導入生成式 AI 系統，希望自動產出客服回覆與內部文件摘要。系統需能理\n解使用者輸入的完整語句內容，並在回覆中維持語意連貫，即使對話內容較長仍\n能保持上下文一致性。基於上述需求，下列何種模型架構最為適合？\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 2 頁，共 11 頁 \n答案 題目",
+    "options": {
+      "A": "卷積神經網路（Convolutional Neural Network, CNN）；",
+      "B": "遞迴神經網路（Recurrent Neural Network, RNN）；",
+      "C": "基於 Transformer 架構的自迴歸模型（Autoregressive Model）；",
+      "D": "生成對抗網路（Generative Adversarial Network, GAN）"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 1
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-06",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "OpenAI 已為 Sora 生成的影片提供多種出處證明機制，以降低誤導性或欺騙性內\n容帶來的風險。下列何者不屬於目前 OpenAI 官方為 Sora 內容提供的出處證明工\n具？",
+    "options": {
+      "A": "所有資產上內嵌的 C2PA（Content Credentials）元數據；",
+      "B": "預設可見的動態浮水印；",
+      "C": "用於追蹤生成內容的內部反向影像與音訊搜尋工具；",
+      "D": "平台對外開放的實時來源驗證介面"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-07",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "某企業導入 No-Code/Low-Code 平台，讓各部門能自行建立資料分析與流程應用。\n隨著使用範圍擴大，管理層開始關注資料權限、存取紀錄與合規要求。依資料治\n理觀點，下列何者最合理描述此類平台對企業治理機制的典型影響？",
+    "options": {
+      "A": "平台內建角色權限與資料存取控管機制，有助治理制度落實；",
+      "B": "平台強化部門自主性，通常使既有治理流程難以延續；",
+      "C": "平台主要支援應用快速開發，資料治理仍需完全仰賴外部系統；",
+      "D": "平台透過自動化設定機制，可顯著降低治理與合規管理需求"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-08",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "某製造企業規劃於設備端建置邊緣運算（Edge Computing）架構，並以 No-\nCode/Low-Code 平台開發即時監控應用。測試顯示，系統在雲端環境執行順暢，\n但部署至邊緣裝置後出現回應延遲與效能下降。依此情境判斷，下列何者最合理\n解釋該現象？",
+    "options": {
+      "A": "邊緣運算架構可降低系統對效能的需求；",
+      "B": "No-Code/Low-Code 平台僅能在雲端環境執行；",
+      "C": "雲端部署通常比邊緣部署更容易出現延遲；",
+      "D": "邊緣裝置通常受限於運算能力與可用資源"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-09",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "某企業使用生成式 AI 進行文字分類，初期僅根據既有業務資料設計少量樣本提示\n（Few-shot Prompting） 。當模型應用至新市場資料時，團隊發現分類結果明顯不穩\n定，且原先提供的範例並未涵蓋新市場常見的表達方式。依此情境判斷，下列何\n者最可能為主要原因？",
+    "options": {
+      "A": "模型容易對單一範例產生過度記憶；",
+      "B": "少量範例難以涵蓋新情境的資料差異；",
+      "C": "Prompt 設計無法引導模型擷取共通特徵；",
+      "D": "模型推理能力不足以完成分類任務\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 3 頁，共 11 頁 \n答案 題目"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 2
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-10",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某企業建置檢索增強生成（Retrieval-augmented generation, RAG）系統支援內部知\n識查詢。隨著使用量提升，團隊發現模型回覆品質穩定，但推論延遲與運算成本\n逐漸增加。專案規劃在維持回覆品質前提下進行效能優化。在此情境下，若採用\n知識蒸餾（Knowledge Distillation） ，下列敘述何者最為合理？",
+    "options": {
+      "A": "將檢索資料轉換為結構化規則以取代模型；",
+      "B": "僅透過增加檢索文件數量改善效能；",
+      "C": "停用生成模型以避免延遲問題；",
+      "D": "使小型模型學習大型模型行為，以降低推論成本"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-11",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "某零售企業規劃提升門市數據應用能力，目標包括：門市主管可自行調整分析畫\n面與檢視指標呈現，以及由行銷部門建立銷售預測模型，以支援補貨與促銷規\n劃。企業在選型時以工具的主要功能定位與典型用途作為評估依據。依此需求判\n斷，下列哪一項 AI 工具使用規劃最合理？",
+    "options": {
+      "A": "以 AutoML 作為分析介面調整平台，No-Code 平台用於模型訓練；",
+      "B": "以 No-Code 平台支援分析與介面調整，AutoML 負責模型建立；",
+      "C": "僅導入 No-Code 平台，同時滿足高階模型建立與分析需求；",
+      "D": "僅導入 AutoML，以兼顧介面調整與模型訓練"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-12",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "下列何者最能正確說明 Model Context Protocol（MCP）與檢索增強生成\n（Retrieval-Augmented Generation, RAG）在功能定位上的主要差異？",
+    "options": {
+      "A": "MCP 主要用於降低模型訓練成本；RAG 主要用於提升推論速度；",
+      "B": "MCP 著重模型與外部工具或系統互動；RAG 著重補充模型知識來源；",
+      "C": "RAG 必須依賴向量資料庫；MCP 不需任何外部整合；",
+      "D": "RAG 屬標準化通訊協議；MCP 屬資料檢索技術"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-13",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "某企業建置文件型知識查詢系統，將大量長篇內部文件轉換為可供生成式 AI 使用\n的知識來源。在測試過程中，團隊發現若直接以整份文件進行檢索，模型回覆常\n包含無關內容，且引用段落不夠精準。團隊評估後，決定導入 Chunking 機制的主\n要目的為何？",
+    "options": {
+      "A": "透過縮短輸入長度，加速模型推理流程；",
+      "B": "提升檢索結果的語意對齊程度，並降低長文件帶來的干擾；",
+      "C": "減少模型執行時的記憶體使用量，以提升系統穩定性；",
+      "D": "讓模型在生成回覆時具備更高的創意發揮空間"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-14",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "某企業導入大型語言模型（LLM）分析內部報表，使用者經常提供 Excel 匯出的\n表格資料（如銷售數據與統計表） 。測試時發現，模型對原始表格解析效果不穩\n定。為提升模型理解與回應品質，下列哪一種上下文工程（Context Engineering）\n作法較為適當？\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 4 頁，共 11 頁 \n答案 題目",
+    "options": {
+      "A": "將表格內容轉換為結構化 JSON 或 Markdown table；",
+      "B": "在維持原始表格呈現方式下，補充欄位與數據說明；",
+      "C": "將表格資料隨機切割後分段輸入；",
+      "D": "直接提供原始表格內容以保留完整資訊"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 3
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-15",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "在生成式 AI 應用設計中，情境感知代理（Context-aware Agent）的核心特性為\n何？",
+    "options": {
+      "A": "能依任務需求即時重新訓練模型參數以優化結果；",
+      "B": "僅依使用者當前輸入指令執行任務，不保留歷程資訊；",
+      "C": "具備跨模態處理能力，可同時理解文字與影像內容；",
+      "D": "能利用對話歷史、任務狀態調整行為與決策"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-16",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "某企業建置 Agentic AI 系統處理跨部門複雜任務，團隊以解決方案圖譜（Solution \nGraph）作為規劃框架。下列何者為 Solution Graph 的主要功能？",
+    "options": {
+      "A": "取代語言模型推理機制，改以圖形搜尋完成決策；",
+      "B": "作為任務知識庫，用於儲存 AI 已完成案例以供檢索；",
+      "C": "限制代理（Agent）僅能依固定流程執行，以降低行為不確定性；",
+      "D": "定義代理（Agent）可參考的任務分解與決策路徑結構"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-17",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某企業提供大型語言模型（LLM）API 服務，需支援高併發請求與流量波動，同\n時要求服務不中斷並具備故障容忍能力。若以高可用性與可擴展性為主要設計原\n則，下列哪一種部署方式較為適當？",
+    "options": {
+      "A": "採用單一高效能虛擬機（VM）集中部署，以提升資源使用效率；",
+      "B": "建立多個模型服務實例並透過負載分散機制提供服務；",
+      "C": "將推論任務改由用戶端設備分擔，以降低伺服器負載壓力；",
+      "D": "使用 FTP 協議傳輸請求與回應，以減少服務通訊負擔"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-18",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "關於 ChatGPT、Anthropic Claude、GitHub Copilot 等 AI 程式碼輔助工具的運作原\n理，下列敘述何者正確？",
+    "options": {
+      "A": "這些工具基於大型語言模型，經由大量程式碼與文本訓練，透過預測下一個符\n號來生成程式碼，但不保證產生程式碼的正確性；",
+      "B": "GitHub Copilot 會在提供程式碼建議前執行並驗證該程式碼，確保其執行結果\n正確無誤；",
+      "C": "Anthropic Claude 的程式碼建議並非即時生成，而是從事先整理的已知解答資料\n庫中檢索而得；",
+      "D": "ChatGPT 內建完整的編譯器，可在輸出程式碼前自動編譯並更正所有語法與邏\n輯錯誤\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 5 頁，共 11 頁 \n答案 題目"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 4
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-19",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "某新創公司採用 MVP（Minimum Viable Product）策略，導入 Vibe Coding 以加速\n開發，雖然初期能快速產出可運作功能，但技術主管提醒，在正式上線前仍可能\n存在程式碼品質與安全風險。下列哪一項措施最合理，以降低品質與安全問題？",
+    "options": {
+      "A": "直接沿用 AI 生成程式碼至正式環境，以降低開發成本；",
+      "B": "持續優化提示詞，即可避免大部分品質問題；",
+      "C": "將生成程式碼納入審查、重構與安全測試流程；",
+      "D": "限制開發者修改 AI 生成之程式碼架構，以維持一致性"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-20",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "在規劃生成式 AI 解決方案時，下列何種應用場景最適合採用 GPT-Realtime 類型\n模型？",
+    "options": {
+      "A": "需長時間批次處理的大規模報表生成任務；",
+      "B": "即時資料查詢與結構化資訊檢索系統；",
+      "C": "即時語音客服與互動式 AI 代理；",
+      "D": "以高一致性為優先的法規文件自動摘要"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-21",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "關於 2025 年 OpenAI 提供的 AgentKit，下列何者最能描述其主要用途？",
+    "options": {
+      "A": "建立強化式學習（Reinforcement Learning）訓練所需的互動式模擬環境；",
+      "B": "提供代理（Agent）模型的大規模預訓練與權重優化機制；",
+      "C": "「Agent-to-Agent」的代理通訊協議；",
+      "D": "支援 Agents 的建構、工具整合與任務流程開發"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-22",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "所有在 Gemini 應用程式透過 Veo 生成的影片，皆採用何種技術措施來協助企業用\n戶應對 AI 生成內容可能帶來的不實資訊風險？",
+    "options": {
+      "A": "嚴格限制所有用戶每日的影片生成次數與使用時間；",
+      "B": "在所有生成影片的開頭與結尾處強制加入明顯的 AI 標示警語；",
+      "C": "要求所有影片輸出時必須附帶至少 10 秒的免責聲明片段；",
+      "D": "使用 SynthID 技術在每一幀（frame）影片中嵌入不可見的數位浮水印"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-23",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "某保險公司想建立智慧理賠系統，包含兩個功能：(1)自動判斷理賠案件是否為詐\n欺案件 (2)自動生成理賠調查報告。請問這兩個功能分別屬於哪種 AI 技術類型？",
+    "options": {
+      "A": "(1)鑑別式 AI (2)生成式 AI；",
+      "B": "(1)生成式 AI (2)鑑別式 AI；",
+      "C": "兩者都是鑑別式 AI；",
+      "D": "兩者都是生成式 AI"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-24",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某大型製造工廠導入生成式 AI 系統來優化能源消耗，每日需處理約 10 萬筆設備\n數據並生成能源優化建議。系統每月 API 調用成本約 15 萬元，內部維護人力成本\n8 萬元，基礎設施成本 5 萬元。該工廠評估導入效益時，下列哪一項總體擁有成本\n（Total Cost of Ownership, TCO）分析最完整？\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 6 頁，共 11 頁 \n答案 題目",
+    "options": {
+      "A": "主要以 API 調用成本 15 萬元作為 TCO 評估基礎；",
+      "B": "以 API 調用成本 15 萬元及維護人力成本 8 萬元進行整體估算；",
+      "C": "綜合 API 調用、維護人力與基礎設施等直接成本進行評估，共約 28 萬元；",
+      "D": "除直接成本外，並考量訓練、系統整合與資安合規等相關支出"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 5
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-25",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "某機構計畫導入生成式 AI 旅遊資訊服務對話系統自動生成多語言對話。目前每月\n需人工翻譯 600 則訊息，每則成本 50 元；若改用 ChatGPT API，每則訊息需 2000 \nTokens，而 Token 成本 0.8 元/1000 Tokens，但需額外投入系統整合費用 20 萬元。\n關於投資報酬率（Return on Investment, ROI）評估，下列何者最為正確？",
+    "options": {
+      "A": "每月節省成本 29,040 元，系統整合成本約 7 個月回收；",
+      "B": "每月節省成本 30,000 元，系統整合成本約 7 個月回收；",
+      "C": "每月節省成本 28,040 元，系統整合成本約 8 個月回收；",
+      "D": "每月節省成本 25,000 元，系統整合成本約 8 個月回收"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-26",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "某支付平台為了強化洗錢行為檢測，計劃導入生成式 AI 技術來輔助分析可疑交易\n模式。該平台擁有大量歷史交易記錄和已知洗錢案例資料，希望 AI 能自動生成可\n疑交易的特徵描述報告。下列哪一種生成式 AI 技術最適合此需求？",
+    "options": {
+      "A": "使用 Midjourney 生成交易流程圖像；",
+      "B": "採用 Few-shot Learning 訓練圖像識別模型；",
+      "C": "運用 RAG 檢索增強生成技術結合歷史案例資料庫；",
+      "D": "直接使用 ChatGPT 的基礎模型進行分析"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-27",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "某紡織公司希望建立自動化品質檢測流程，既有的 AI 系統檢測到布料瑕疵時，需\n自動拍照存檔、發送通知給品管人員。該公司具有一定開發人力，希望快速建置\n此工作流程，並保有彈性調整空間，下列哪一種解決方案最適合？",
+    "options": {
+      "A": "使用 n8n 建立工作流（Workflow） ，整合AI 檢測 API、檔案系統、通訊軟體；",
+      "B": "委外開發客製化程式，完全符合公司需求規格；",
+      "C": "採購現成的品質管理軟體，直接導入使用；",
+      "D": "使用 Excel 巨集搭配人工作業處理檢測結果"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-28",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "某市政府交通局計劃導入生成式 AI 技術來自動生成公車到站時間預測的文字報\n告，每日需處理約 50 萬筆交通資料並生成 1000 份報告。在評估導入成本時，團\n隊希望進行 Token Economics 分析（指模型推理與生成過程中，Token 使用量及其\n費用） 。下列何者不屬於Token Economics 的考量範圍？",
+    "options": {
+      "A": "每次 API 呼叫所需的輸入 Token 數量；",
+      "B": "生成報告內容所消耗的輸出 Token 費用；",
+      "C": "AI 模型訓練階段使用 Token 數量所需的 GPU 記憶體成本；",
+      "D": "模型推理過程中的 Token 使用量統計\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 7 頁，共 11 頁 \n答案 題目"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 6
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-29",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "某農業合作社希望建立一套自動化工作流程，當農民透過手機 APP 回報田間病蟲\n害照片時，系統能自動通知相關專家、建立案件紀錄並排程現場訪查。該合作社\nIT 資訊人力有限，僅有一位具備基礎程式概念的人員。下列哪一種開發方式最適\n合此需求？",
+    "options": {
+      "A": "採用傳統程式開發，從零開始撰寫完整系統；",
+      "B": "使用純粹的 No-Code 平台，完全不需要任何程式技能；",
+      "C": "使用 Low-Code 平台，結合視覺化拖拉與少量程式碼；",
+      "D": "直接購買現成的農業管理軟體，不進行客製化"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-30",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "某市政府環保局想建立一個垃圾分類查詢系統，讓民眾輸入物品名稱後自動判斷\n分類。由於垃圾種類繁多，但每種分類的訓練範例有限，工程師決定採用少樣本\n學習（Few-shot Learning）技術。下列何者為少樣本學習（Few-shot Learning）的\n主要特徵？",
+    "options": {
+      "A": "需重新蒐集大規模標註資料，以確保模型具備穩定表現；",
+      "B": "透過少量任務示例，引導模型適應新情境或新分類需求；",
+      "C": "不需任何範例輸入，即可完成新任務推論；",
+      "D": "僅適用於自然語言處理任務，對其他模態效果有限"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-31",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某有機農場累積了十年的病蟲害防治紀錄文件，包含不同作物的病害症狀描述、\n防治方法和效果評估。農場主人希望建立一個 AI 助手，能根據農民描述的作物症\n狀，快速提供相關的防治建議和歷史案例。下列哪一種技術最適合解決這個需\n求？",
+    "options": {
+      "A": "直接使用 ChatGPT 的預訓練知識回答農業問題；",
+      "B": "將所有文件內容加入 ChatGPT 的系統提示詞中；",
+      "C": "採用 RAG 技術，將農場文件建立向量資料庫，結合大語言模型生成回答；",
+      "D": "使用少樣本學習（Few-shot Learning） ，在提示詞中提供3-5 個病害案例"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-32",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "隨著企業加速導入 AI，No-Code/Low-Code 平台逐漸成為模型開發與產品化的常\n見工具。相較於傳統自行撰寫程式的建模流程，下列何者最能正確描述此類平台\n在模型訓練機制上的典型特性？",
+    "options": {
+      "A": "透過視覺化介面與標準化流程，協助完成模型訓練與調校；",
+      "B": "主要提供既有模型推論能力，通常不支援重新訓練；",
+      "C": "著重資料處理與轉換，模型訓練仍需外部工具完成；",
+      "D": "多數僅適用於特定大數據框架（如 Spark）的訓練流程"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-33",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "某醫療院所希望改善行政效率，規劃讓各科室人員可自行建立行政回報與內部申\n請表單，並導入 AI 功能以自動判讀與分類填寫內容（如問題類型或需求性質） ，\n同時需兼顧流程調整彈性與降低系統開發維運負擔。下列哪一種技術組合最適\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 8 頁，共 11 頁 \n答案 題目 \n合？",
+    "options": {
+      "A": "Low-Code 平台 × 預訓練語言模型 API；",
+      "B": "No-Code 平台 × 規則式自動化（Rule-based Automation）；",
+      "C": "傳統程式開發 × 自建深度學習模型；",
+      "D": "試算表工具 × 手動資料標記分析"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 7
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-34",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "某企業導入 No-Code/Low-Code 平台開放各部門自行開發應用。半年後發現：出\n現多個功能相近系統、資料欄位定義不一致，且部分應用未經審核即上線，並伴\n隨權限與維運管理混亂。下列何者最可能為根本問題？",
+    "options": {
+      "A": "缺乏統一的開發與上線管理機制；",
+      "B": "平台提供過高的應用設計自主性；",
+      "C": "部門未建立共用的資料分析呈現標準；",
+      "D": "系統整合與自動化能力尚未完善"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-35",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "在生成式 AI 文字生成模型設計中，Encoder–Decoder 與 Decoder-only 為常見架\n構。下列何者最能正確說明兩者在資訊處理與生成機制上的核心差異？",
+    "options": {
+      "A": "Encoder–Decoder 透過編碼與解碼階段處理序列，Decoder-only 則以單一模型完\n成處理；",
+      "B": "Encoder–Decoder 區分輸入理解與內容生成階段，Decoder-only 以單一模型同時\n處理上下文與生成；",
+      "C": "Decoder-only 架構主要依賴外部知識檢索，Encoder–Decoder 則不需要；",
+      "D": "Encoder–Decoder 架構僅適用於翻譯任務，Decoder-only 架構較適合對話任務"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-36",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "某連鎖零售企業使用生成式 AI 協助規劃門市補貨策略。決策時需同時考量多項彼\n此相關的因素，例如：庫存水位、促銷活動、區域銷售差異與物流限制。專案團\n隊發現，AI 雖能逐步說明推論過程，但對於多條件之間的相互影響掌握不足，導\n致建議結果偶有偏差。若希望透過提示工程（Prompt Engineering）改善此問題，\n下列哪一種策略最為適合？",
+    "options": {
+      "A": "Chain of Thought，要求模型逐步展開推論；",
+      "B": "Tree of Thoughts，增加多種推論路徑探索；",
+      "C": "Graph Prompting，以結構化方式呈現條件與關聯；",
+      "D": "Zero-shot Prompting，避免範例影響模型判斷"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-37",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "某電商平台導入生成式 AI 客服助理，用於自動回覆顧客詢問。營運需求包含：需\n即時反映每日更新的促銷活動與商品資訊，同時維持品牌一致的回覆語氣，且企\n業希望避免因模型重新訓練所造成的成本增加與系統不穩定。在此情境下，下列\n哪一種技術策略最合理？",
+    "options": {
+      "A": "僅進行 Fine-tuning，使模型同時學習品牌語氣與即時促銷內容；\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 9 頁，共 11 頁 \n答案 題目",
+      "B": "僅導入 RAG 更新促銷資訊，期望模型直接從檢索內容學習品牌語氣；",
+      "C": "透過 Prompt Engineering 控制回覆風格，並以 RAG 引入最新商品與活動資訊；",
+      "D": "持續進行增量 Fine-tuning，以確保活動資訊同步更新"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 8
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-38",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某企業規劃導入生成式 AI 助理，在正式全面部署前進行概念驗證（PoC） ，下列\n何者最不適合作為此階段的主要工作？",
+    "options": {
+      "A": "驗證模型在實際使用情境下的回覆品質與穩定性；",
+      "B": "測試 AI 功能與業務需求的匹配程度；",
+      "C": "制定跨部門使用規範，與長期治理框架；",
+      "D": "評估系統整合可行性與技術限制"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-39",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "某企業規劃導入生成式 AI 客服系統，需處理顧客查詢並引用歷史交易資料。法\n遵部門在風險評估中指出，系統若不當處理顧客個人資料，可能引發合規與法律\n責任。若專案初期希望從資料層面降低敏感資訊暴露風險，下列敘述何者最為合\n理？",
+    "options": {
+      "A": "強化模型輸出審查與遮罩機制，以過濾可能出現的敏感資訊；",
+      "B": "設定 AI 回覆範圍與角色權限，限制其存取特定類型資料；",
+      "C": "將資料集中於加密儲存環境，並加強系統存取控管；",
+      "D": "僅提供必要資料或數據欄位與去識別化策略，減少模型接觸可識別個資"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-40",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "某企業導入大型語言模型（LLM）進行客服自動化，並已透過 Fine-Tuning 學習企\n業標準問答範例，但在實務運作中仍出現回應策略未符合服務優先順序及語氣與\n品牌風格不一致的情況，因此技術團隊建議再導入 Reinforcement Fine-tuning\n（RFT）機制進行優化，其主要目的為何？",
+    "options": {
+      "A": "擴展模型的知識涵蓋範圍與資料記憶能力；",
+      "B": "透過 reward 訊號調整模型回應策略與行為偏好；",
+      "C": "提升模型推論速度與降低回應延遲；",
+      "D": "降低 prompt 設計複雜度並取代訓練流程"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-41",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "企業在評估 AI 決策模型是否存在資料分布偏差時，下列何者最屬於偏見檢測\n（Bias Detection）而非偏見緩解（Bias Mitigation）措施？",
+    "options": {
+      "A": "比較不同資料分布的模型預測結果分布與錯誤率；",
+      "B": "重新加權訓練樣本以平衡資料分布代表性；",
+      "C": "在推論階段加入輸出過濾規則；",
+      "D": "調整模型決策閾值（Decision Threshold）以降低預測差異"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-42",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "某企業希望利用含敏感資訊的資料進行 AI 模型訓練，但政策要求原始資料不得外\n洩，且資料可集中於安全環境中處理。同時，企業希望在資料使用過程中，即使\n資料處於加密狀態，仍能完成模型計算。在此需求下，下列哪一種技術最為適\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 10 頁，共 11 頁 \n答案 題目 \n合？",
+    "options": {
+      "A": "聯邦學習（Federated Learning）；",
+      "B": "同態加密（Homomorphic Encryption）；",
+      "C": "零知識證明（Zero-knowledge Proof）；",
+      "D": "資料匿名化（Data Anonymization）"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 9
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-43",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "某金融服務公司規劃導入生成式 AI，在評估模型部署方式時，基於內部控制與治\n理要求，企業考慮將大型語言模型建置於公司可管理環境，而非直接採用外部雲\n端服務。下列何者最能合理說明此部署決策的潛在優勢？",
+    "options": {
+      "A": "有助提升模型回覆穩定性並降低隨機性影響；",
+      "B": "可降低敏感資料需傳輸至外部服務的風險；",
+      "C": "可直接減少模型訓練與維運所需資源投入；",
+      "D": "可避免模型輸出偏差與幻覺（Hallucination）問題"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-44",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12102",
+    "questionText": "某智慧製造廠導入語音互動 AI 助理，作業人員可透過語音查詢設備狀態與操作指\n引。系統流程包含語音轉文字、語言模型生成回覆，以及即時查詢內部系統資\n料。測試結果顯示：語音轉文字在專業設備術語上錯誤率偏高；語言模型回覆偶\n有內容不夠精準；系統整體回應速度略慢但仍在可接受範圍。若專案目標為優先\n確保正確執行指令，下列改進措施的執行順序何者最合理？",
+    "options": {
+      "A": "優化語言模型 → 強化語音模型 → 優化系統效能 → 調整生成參數；",
+      "B": "強化語音模型 → 優化語言模型與知識補充 → 調整生成參數 → 優化系統效\n能；",
+      "C": "優化系統效能 → 強化語音模型 → 優化語言模型與知識補充 → 調整生成參\n數；",
+      "D": "強化語音模型 → 優化系統效能 → 優化語言模型與知識補充 → 調整生成參\n數"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-45",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12201",
+    "questionText": "某企業導入生成式 AI 助理，協助內部人員撰寫專案建議與分析報告。團隊希望透\n過思維鏈（Chain of Thought, CoT）提示設計提升模型輸出的邏輯性與推理透明\n度，下列何者最符合該提示策略？",
+    "options": {
+      "A": "「請直接給出最終建議，不需顯示分析過程。」；",
+      "B": "「以下提供兩份分析報告範例，請依相同格式產出新報告。」；",
+      "C": "「請將任務拆為三個步驟：資料整理 → 重點摘要 → 建議產出。」；",
+      "D": "「請逐步說明你的判斷依據與推理過程，最後再給出結論。」"
+    },
+    "answer": "D",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-46",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12202",
+    "questionText": "某金融監理機構規劃導入生成式 AI 以協助內部人員分析申報文件與監理報告，系\n統需處理大量涉及企業敏感資料與未公開資訊。主管機關明確要求「資料安全與\n法規遵循必須優先於導入速度與成本考量」 。在此條件下，下列哪一種策略最為適\n115 年第一次 AI 應用規劃師-初級能力鑑定【公告試題】 \n第二科：生成式 AI 應用與規劃 \n考試日期：115 年 03 月 21 日 \n第 11 頁，共 11 頁 \n答案 題目 \n當？",
+    "options": {
+      "A": "採用雲端大型語言模型 API，並透過資料遮罩與加密機制降低外洩風險；",
+      "B": "導入開源模型進行私有化部署，以兼顧成本彈性與模型可控性；",
+      "C": "自行訓練並私有化部署模型，同時建立存取控管與稽核機制；",
+      "D": "先驗證模型效益，再逐步補強合規與資安架構"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 10
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-47",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12301",
+    "questionText": "某製造企業規劃導入生成式 AI 協助產線異常紀錄分析，系統將根據設備回報與維\n修紀錄自動產出問題摘要與建議處置說明。在試行測試階段，為降低營運與決策\n風險，下列何者最應優先驗證？",
+    "options": {
+      "A": "AI 生成建議與實際工程判斷的一致性與正確性；",
+      "B": "系統在高資料量輸入下的處理速度與延遲表現；",
+      "C": "模型對不同設備品牌資料格式的轉換能力；",
+      "D": "異常分析報告的視覺化呈現與介面易讀性"
+    },
+    "answer": "A",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-48",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12302",
+    "questionText": "某企業將機器學習模型部署於線上推薦系統。模型在測試階段表現良好，但上線\n數月後，點擊率與預測準確度逐漸下降。經分析發現，近期使用者行為模式與模\n型訓練期間的資料特徵出現顯著變化。此現象最可能屬於下列何者？",
+    "options": {
+      "A": "模型過度擬合訓練資料，無法泛化至未知樣本；",
+      "B": "特徵工程設計不佳，導致輸入資訊不足；",
+      "C": "資料統計特徵隨時間改變，影響模型推論效果；",
+      "D": "系統資料結構調整，造成特徵欄位錯置"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-49",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12303",
+    "questionText": "某企業使用 Low-Code 平台建置內部營運系統，系統需整合財務、庫存與第三方\n物流服務。團隊希望確保系統在跨部門流程與外部服務整合下，具高可靠性與可\n測試性。下列哪一項作法最能達成目標？",
+    "options": {
+      "A": "只透過平台提供的流程模擬與即時預覽，檢查常用操作路徑；",
+      "B": "建立自動化測試流程，結合模擬外部服務與可重複執行的整合測試；",
+      "C": "將測試重點放在使用者介面操作，確認操作流程是否順暢；",
+      "D": "上線後再透過使用者回饋與報表監控系統行為，進行修正"
+    },
+    "answer": "B",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  },
+  {
+    "id": "junior-l12-official-11501-l12-50",
+    "level": "L1",
+    "subjectCode": "L12",
+    "topicCode": "L12101",
+    "questionText": "某招聘公司使用生成式 AI 生成面試問題與候選人評估建議。團隊發現模型可能對\n性別或年齡產生的資料分布偏差。下列哪一種策略最能有效降低生成偏差輸出的\n風險？",
+    "options": {
+      "A": "調整模型架構與參數，使生成更靈活與多樣化；",
+      "B": "大幅增加訓練資料量，但不清理或平衡資料中的性別與年齡分布；",
+      "C": "在生成後對模型輸出進行人工審查，並依偏差情況修正結果；",
+      "D": "僅允許高階主管操作系統，透過人員篩選控制生成結果"
+    },
+    "answer": "C",
+    "explanation": "官方公告試題提供正解；本 MVP 先保留解析欄位，後續可由課程段落補強。",
+    "sourceRef": {
+      "sourceFile": "junior-l12-official-11501.pdf",
+      "sourceUrl": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9AAI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83_%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_20260410164328.pdf",
+      "page": 11
+    },
+    "examMode": "official"
+  }
+]
