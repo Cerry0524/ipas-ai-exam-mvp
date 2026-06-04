@@ -1,180 +1,180 @@
-# iPAS AI Mobile Study, Audio, and QA Interface Design
+# iPAS AI 手機學習、語音導覽與 QA 介面設計
 
-## Status
+## 狀態
 
-Approved direction from visual review: use three primary mobile pages, each with its own purpose-built panel.
+已由視覺討論確認方向：採用三個主要手機頁面，每個頁面使用對應的專注面板。
 
-## Goals
+## 目標
 
-The current MVP already supports lessons, practice, staged mock tests, official timed tests, review, SQLite progress, and `expo-speech`. This design improves the product interface for mobile use:
+目前 MVP 已支援課程、歷史考題練習、階段模擬測驗、正式計時測驗、回顧常錯題、SQLite 進度紀錄，以及 `expo-speech`。本設計要進一步優化手機端產品介面：
 
-- Make walking or commuting lesson listening usable with large controls and visible progress.
-- Make focused reading and course navigation clear on a phone.
-- Make QA practice, official tests, and wrong-answer review easier to enter from one test-oriented page.
-- Keep the Expo Web / Android / iOS structure intact.
+- 讓使用者走路或通勤時，可以用大按鈕與明確進度聽課。
+- 讓使用者坐下閱讀時，可以清楚瀏覽課程章節與官方考綱。
+- 讓 QA 練習、正式測驗、錯題回顧集中在一個測驗導向頁面。
+- 保留 Expo Web / Android / iOS 三平台架構。
 
-## Information Architecture
+## 資訊架構
 
-Replace the current five equal top-level sections with three primary mobile modes:
+將目前五個同等級的上方 section，收斂成三個手機主要模式：
 
 1. `聽課`
-   - Walking-first audio guidance.
-   - Large play / stop / previous / next controls.
-   - Current lesson block title, key points, bookmark, and quick QA entry.
-   - Progress indicators for both current spoken block and overall course listening progress.
+   - 以走路聽課為優先。
+   - 大型播放 / 停止 / 上一段 / 下一段控制。
+   - 顯示目前課程段落標題、重點提示、書籤與快速 QA 入口。
+   - 顯示目前朗讀段落進度，以及整體課程聽課進度。
 
 2. `課程`
-   - Reading-first course map.
-   - Subject switcher for L11 / L12.
-   - Course progress, official topic mapping, chapter list, read/listened state, read and speak actions.
-   - Official source and exam standard information stays here as supporting reference.
+   - 以坐下閱讀與課程導覽為優先。
+   - L11 / L12 科目切換。
+   - 顯示課程進度、官方考綱對應、章節清單、已讀/已聽狀態，以及閱讀/朗讀操作。
+   - 官方來源與考試標準資訊收在此頁作為參考。
 
 3. `測驗`
-   - Practice and assessment hub.
-   - Quick QA, historical questions, staged mock exam, official timed exam, wrong-answer review.
-   - Keeps official 50-question / 75-minute rules visible near the official test action.
+   - 作為練習與評量中心。
+   - 包含快速 QA、歷史考題、階段模擬測驗、正式計時測驗、錯題回顧。
+   - 在正式測驗入口附近保留官方規則提示：每科 50 題、75 分鐘。
 
-## Audio Progress Model
+## 語音進度模型
 
-`expo-speech` does not provide a stable real duration for TTS on every platform. MVP will estimate speech duration from text length.
+`expo-speech` 在各平台上不穩定提供真正的 TTS duration。因此 MVP 會用文字長度估算朗讀時間。
 
-The app should store and display:
+App 需要計算並顯示：
 
 - `estimatedDurationSeconds`
-  - Derived from `speechText.length`.
-  - Use a conservative Chinese TTS estimate, roughly 4.5 to 5.5 characters per second.
-  - Clamp to a practical minimum so very short blocks still show useful progress.
+  - 由 `speechText.length` 推估。
+  - 使用保守的中文 TTS 估算值，約每秒 4.5 到 5.5 個中文字。
+  - 設定實用的最小秒數，避免很短的段落進度條太快結束。
 - `elapsedSpeechSeconds`
-  - A timer started when `Speech.speak` begins.
-  - Stops when speech stops, completes, or the user switches subject/lesson.
+  - `Speech.speak` 開始時啟動 timer。
+  - 當朗讀停止、完成，或使用者切換科目/課程段落時停止。
 - `speechPercent`
-  - `elapsedSpeechSeconds / estimatedDurationSeconds`, capped at 100%.
+  - `elapsedSpeechSeconds / estimatedDurationSeconds`，最高顯示 100%。
 - `courseListenPercent`
-  - Based on listened blocks in local SQLite over total course units.
-  - Can later be refined to weighted duration, but MVP may count completed blocks.
+  - 依據 SQLite 中已聽段落數 / 該科總課程段落數計算。
+  - 未來可改成依估算 duration 加權，但 MVP 先以段落完成數計算即可。
 
-The `聽課` page should show:
+`聽課` 頁面需要顯示：
 
-- Current block time: `04:20 / 06:00`.
-- Current block percent: `72%`.
-- Overall course progress: `68%`.
-- Support text such as `已聽 7 段 · 已讀 10 段 · 剩 18 分鐘`.
+- 目前段落時間：`04:20 / 06:00`。
+- 目前段落百分比：`72%`。
+- 整體課程進度：`68%`。
+- 輔助文字，例如：`已聽 7 段 · 已讀 10 段 · 剩 18 分鐘`。
 
-If speech is active and the user switches to `課程` or `測驗`, show a compact mini-player with current title, percent, and a stop action.
+若語音正在播放，使用者切換到 `課程` 或 `測驗` 時，需要顯示精簡迷你播放列，包含目前標題、進度百分比與停止操作。
 
-## UI Structure
+## UI 結構
 
-### Shared Shell
+### 共用外框
 
-- Mobile-first layout with bottom tab navigation: `聽課`, `課程`, `測驗`.
-- Desktop can keep a wider two-column layout, but the primary design target is phone width.
-- Use large touch targets, stable heights, and readable Traditional Chinese text.
-- Avoid marketing-page styling, excessive card stacks, and decorative visuals.
+- Mobile-first 版面，底部固定 tab：`聽課`、`課程`、`測驗`。
+- 桌面版可維持較寬的兩欄 layout，但主要設計目標是手機寬度。
+- 使用大觸控區、穩定高度、易讀的繁體中文文字。
+- 避免行銷頁風格、過度卡片堆疊，以及裝飾性視覺元素。
 
-### `聽課` Page
+### `聽課` 頁
 
-Top area:
+上方區域：
 
-- Subject and unit position, for example `L11 · 12/16`.
-- Page title `走路聽課導覽`.
-- Overall course progress bar and percent.
+- 顯示科目與段落位置，例如 `L11 · 12/16`。
+- 頁面標題：`走路聽課導覽`。
+- 整體課程進度條與百分比。
 
-Player area:
+播放器區域：
 
-- Current lesson title.
-- Large central play/stop state.
-- Previous, stop, next controls.
-- Current segment time and percent.
-- Segment progress bar.
+- 目前課程段落標題。
+- 大型中央播放/停止狀態。
+- 上一段、停止、下一段控制。
+- 目前段落時間與百分比。
+- 目前段落進度條。
 
-Support area:
+輔助區域：
 
-- Current key points.
-- `加入書籤`.
-- `3 題快問` or quick QA entry.
+- 目前重點提示。
+- `加入書籤`。
+- `3 題快問` 或快速 QA 入口。
 
-### `課程` Page
+### `課程` 頁
 
-- Subject switcher.
-- Course progress summary with read/listened counts.
-- Chapter/unit list with selected state.
-- Read and speak actions for the selected lesson.
-- Official exam standards and official source list in a compact reference area.
+- 科目切換器。
+- 課程進度摘要，包含已讀/已聽數。
+- 章節/課程段落清單，包含目前選取狀態。
+- 針對目前選取課程提供閱讀與朗讀操作。
+- 官方考試標準與官方來源清單以精簡參考區呈現。
 
-### `測驗` Page
+### `測驗` 頁
 
-- Test mode tiles:
-  - Quick QA / historical practice.
-  - Staged mock exam.
-  - Official timed exam.
-  - Wrong-answer review.
-- Question panel optimized for mobile:
-  - One question at a time for quick QA and official mode.
-  - Large answer buttons.
-  - Clear selected/correct/wrong states after submit.
-- Official mode preserves 50 questions and 75-minute timer.
-- Wrong-answer summary groups by topic and repeated wrong count.
+- 測驗模式入口：
+  - 快速 QA / 歷史題練習。
+  - 階段模擬測驗。
+  - 正式計時測驗。
+  - 錯題回顧。
+- 手機最佳化題目面板：
+  - 快速 QA 與正式模式一次聚焦一題。
+  - 大型答案按鈕。
+  - 交卷或作答後清楚顯示已選、正確、錯誤狀態。
+- 正式模式維持 50 題與 75 分鐘倒數。
+- 錯題摘要依主題與重複錯誤次數分組。
 
-## State And Data Flow
+## 狀態與資料流
 
-Existing content JSON remains the source for course units, official questions, and exam standards.
+既有內容 JSON 繼續作為課程單元、官方題目與考試標準來源。
 
-Existing SQLite storage remains the local persistence layer:
+既有 SQLite 繼續作為本機持久化資料層：
 
-- `attempts` for practice and exam history.
-- `wrong_answers` for repeated wrong aggregation.
-- `lesson_progress` for read and spoken progress.
+- `attempts`：練習與測驗歷史。
+- `wrong_answers`：重複錯題統計。
+- `lesson_progress`：已讀與已聽進度。
 
-Additional in-memory UI state:
+新增的記憶體 UI state：
 
-- active primary mode: `listen`, `course`, `test`.
-- current speech timer state.
-- active lesson unit.
-- active mini-player visibility.
-- active test mode inside `測驗`.
+- 目前主要模式：`listen`、`course`、`test`。
+- 目前語音 timer 狀態。
+- 目前選取課程段落。
+- 迷你播放器是否顯示。
+- `測驗` 頁內的目前測驗模式。
 
-No cloud sync, login, or speech recognition is included in this design.
+本設計不包含雲端同步、登入、語音辨識。
 
-## Testing Plan
+## 測試計畫
 
-Automated tests:
+自動化測試：
 
-- Add unit tests for estimated speech duration and percent calculation.
-- Keep official content tests:
-  - official hosts only,
-  - L11/L12 only in MVP,
-  - 50 official questions per subject,
-  - 75-minute official test rule.
-- Keep grading and wrong-answer aggregation tests.
+- 新增語音估算秒數與百分比計算的單元測試。
+- 保留官方內容測試：
+  - 僅允許官方來源 host。
+  - MVP 僅公開 L11 / L12。
+  - 每科 50 題官方公告試題。
+  - 正式測驗 75 分鐘規則。
+- 保留計分與錯題聚合測試。
 
-Manual Browser verification:
+Browser 手動驗證：
 
-- Mobile viewport:
-  - bottom tabs visible and usable,
-  - `聽課` progress displays estimated time and percent,
-  - speak/stop changes player state,
-  - switching pages while speaking shows mini-player,
-  - `課程` list can select lessons and start reading/speaking,
-  - `測驗` can run quick QA and official test flow.
-- Desktop viewport:
-  - layout remains readable and no text overlaps.
+- 手機 viewport：
+  - 底部 tab 可見且可操作。
+  - `聽課` 顯示估算時間與百分比。
+  - 朗讀/停止會改變播放器狀態。
+  - 播放中切換頁面會顯示迷你播放器。
+  - `課程` 可選取課程段落並閱讀/朗讀。
+  - `測驗` 可完成快速 QA 與正式測驗流程。
+- 桌面 viewport：
+  - 版面仍可讀，文字與 UI 不重疊。
 
-Android verification:
+Android 驗證：
 
-- Expo Go or Android bundle should verify `expo-speech` speak/stop behavior on device/emulator.
-- Pause/resume is still out of MVP scope.
+- 使用 Expo Go 或 Android bundle 驗證 `expo-speech` 在裝置/模擬器上的朗讀與停止行為。
+- 暫停/恢復仍不列入 MVP。
 
-## Intentional Non-Goals
+## 明確不做的範圍
 
-- Real audio-file generation.
-- Exact TTS duration from native platform APIs.
-- Voice Q&A or speech recognition.
-- Cloud account sync.
-- iOS-specific polish beyond keeping Expo compatibility.
+- 產生真正音檔。
+- 從原生平台 API 取得精準 TTS duration。
+- 語音 QA 或語音辨識。
+- 雲端帳號同步。
+- iOS 專屬細節打磨；但保留 Expo 相容性。
 
-## Implementation Notes
+## 實作備註
 
-The likely implementation path is to split the current large `app/index.jsx` into focused components under `src/components/`, while keeping Expo Router simple:
+建議實作時把目前較大的 `app/index.jsx` 拆成 `src/components/` 底下的專注元件，同時維持 Expo Router 結構簡單：
 
 - `StudyShell`
 - `BottomTabs`
@@ -185,4 +185,4 @@ The likely implementation path is to split the current large `app/index.jsx` int
 - `ProgressBar`
 - `QuestionBlock`
 
-The current one-file screen works for MVP, but the three-mode interface will be easier to verify and extend if the page is decomposed during implementation.
+目前單檔頁面足以支撐 MVP，但三模式介面若要便於驗證與後續擴充，實作時應同步拆分元件邊界。
