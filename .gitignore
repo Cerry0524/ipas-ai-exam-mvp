@@ -1,6 +1,7 @@
 node_modules/
 .expo/
 .npm-cache/
+.superpowers/
 dist/
 web-build/
 npm-debug.log*
